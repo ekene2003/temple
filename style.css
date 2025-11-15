@@ -1,0 +1,360 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style-type: none;
+    text-decoration: none;
+  transition: all .5s ease-in-out;
+  scroll-behavior: smooth;
+
+}
+
+
+
+h1,h2,h3{
+      font-family: "Montserrat", sans-serif;
+}
+p{
+      font-family: "Roboto", sans-serif;
+}
+.gold {
+    color: #cca000 !important;
+}
+.gold-bg{
+    background-color:#cca000 ;
+}
+.bd-gold{
+border: 1px solid #cca000;
+}
+.dark-blue {
+    color: #001d3d !important;
+}
+
+.bgdb {
+    background-color: #001d3d;
+}
+
+.blue {
+    color: #003566;
+}
+
+.bgb {
+    background-color: #003566;
+}
+.loader2 {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 99999;
+  background-color: white;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.disappear {
+  animation: vanish 1s forwards;
+}
+
+@keyframes vanish {
+  100% {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+/* From Uiverse.io by Donewenfu */ 
+.loader {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+
+.jimu-primary-loading:before,
+.jimu-primary-loading:after {
+  position: absolute;
+  top: 0;
+  content: '';
+}
+
+.jimu-primary-loading:before {
+  left: -19.992px;
+}
+
+.jimu-primary-loading:after {
+  left: 19.992px;
+  -webkit-animation-delay: 0.32s !important;
+  animation-delay: 0.32s !important;
+}
+
+.jimu-primary-loading:before,
+.jimu-primary-loading:after,
+.jimu-primary-loading {
+  background: #076fe5;
+  -webkit-animation: loading-keys-app-loading 0.8s infinite ease-in-out;
+  animation: loading-keys-app-loading 0.8s infinite ease-in-out;
+  width: 13.6px;
+  height: 32px;
+}
+
+.jimu-primary-loading {
+  text-indent: -9999em;
+  margin: auto;
+  position: absolute;
+  right: calc(50% - 6.8px);
+  top: calc(50% - 16px);
+  -webkit-animation-delay: 0.16s !important;
+  animation-delay: 0.16s !important;
+}
+
+@-webkit-keyframes loading-keys-app-loading {
+
+  0%,
+  80%,
+  100% {
+    opacity: .75;
+    box-shadow: 0 0 #076fe5;
+    height: 32px;
+  }
+
+  40% {
+    opacity: 1;
+    box-shadow: 0 -8px #076fe5;
+    height: 40px;
+  }
+}
+
+@keyframes loading-keys-app-loading {
+
+  0%,
+  80%,
+  100% {
+    opacity: .75;
+    box-shadow: 0 0 #076fe5;
+    height: 32px;
+  }
+
+  40% {
+    opacity: 1;
+    box-shadow: 0 -8px #076fe5;
+    height: 40px;
+  }
+}
+/* From Uiverse.io by vinodjangid07 */
+#checkbox {
+    display: none;
+}
+
+.toggle {
+    position: relative;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition-duration: .5s;
+}
+
+.bars {
+    width: 100%;
+    height: 4px;
+    background-color: white;
+    border-radius: 4px;
+}
+
+#bar2 {
+    transition-duration: .8s;
+}
+
+#bar1,
+#bar3 {
+    width: 70%;
+}
+
+#checkbox:checked+.toggle .bars {
+    position: absolute;
+    transition-duration: .5s;
+}
+
+#checkbox:checked+.toggle #bar2 {
+    transform: scaleX(0);
+    transition-duration: .5s;
+}
+
+#checkbox:checked+.toggle #bar1 {
+    width: 100%;
+    transform: rotate(45deg);
+    transition-duration: .5s;
+}
+
+#checkbox:checked+.toggle #bar3 {
+    width: 100%;
+    transform: rotate(-45deg);
+    transition-duration: .5s;
+}
+
+#checkbox:checked+.toggle {
+    transition-duration: .5s;
+    transform: rotate(180deg);
+}
+/* desktop */
+@media screen and (min-width:768px) {
+    h1{
+        font-size: 4rem !important;
+    }
+    .container-fluid {
+        padding: 0rem 3rem !important;
+    }
+    .h-img{
+        height: 30rem;
+        object-fit: cover;
+    }
+    .mbg{
+        background-image: url("/images/shipping-containers-sunset.jpg");
+        background-size: cover;
+        background-position: bottom ;
+        background-color: #2d2e30;
+        background-blend-mode: overlay;
+    }
+    .philo-img{
+        height: 18rem !important;
+    }
+    .philosophy{
+        background-image: linear-gradient(to left,#003566 30%, #001d3d );
+        background-size: cover;
+    }
+    .b1{
+        background-image: url('./images/7170.jpg');
+        background-size: cover;
+        background-blend-mode: overlay;
+    }
+        .b2{
+        background-image: url('./images/30616.jpg');
+        background-size: cover;
+        background-blend-mode: overlay;
+        background-position: center;
+    }
+        .b3{
+        background-image: url('./images/2148456076.jpg');
+        background-size: cover;
+        background-blend-mode: overlay;
+        background-position: center;
+    }
+        .b4{
+        background-image: url('./images/128482.jpg');
+        background-size: cover;
+        background-blend-mode: overlay;
+    }
+        .b5{
+        background-image: url('./images/10062.jpg');
+        background-size: cover;
+        background-blend-mode: overlay;
+    }
+    .box{
+        height: 12rem !important;
+    }
+    .g-img{
+        height: 20rem;
+        object-fit: cover;
+    }
+}
+
+/* mobile */
+@media screen and (max-width:768px) {
+      h1{
+        font-size: 4rem !important;
+    }
+    .container-fluid {
+        padding: 0rem 1.5rem !important;
+    }
+     .navbar-nav {
+        text-align: center;
+        background-color: #001d3d;
+        border: 1px solid white;
+        margin-top: 1rem;
+    }
+     .h-img{
+        height: 30rem;
+        object-fit: cover;
+    }
+    .mbg{
+        background-image: url("/images/shipping-containers-sunset.jpg");
+        background-size: cover;
+        background-position: bottom ;
+        background-color: #2d2e30;
+        background-blend-mode: overlay;
+    }
+    .mf{
+        display: flex;
+        flex-direction: column !important;
+    }
+    .philo-img{
+        height: 18rem !important;
+    }
+    .philosophy{
+        background-image: linear-gradient(to left,#003566 30%, #001d3d );
+        background-size: cover;
+    }
+    .b1{
+        background-image: url('./images/7170.jpg');
+        background-size: cover;
+        background-blend-mode: overlay;
+    }
+        .b2{
+        background-image: url('./images/30616.jpg');
+        background-size: cover;
+        background-blend-mode: overlay;
+        background-position: center;
+    }
+        .b3{
+        background-image: url('./images/2148456076.jpg');
+        background-size: cover;
+        background-blend-mode: overlay;
+        background-position: center;
+    }
+        .b4{
+        background-image: url('./images/128482.jpg');
+        background-size: cover;
+        background-blend-mode: overlay;
+    }
+        .b5{
+        background-image: url('./images/10062.jpg');
+        background-size: cover;
+        background-blend-mode: overlay;
+    }
+    .box{
+        height: 12rem !important;
+    }
+    .g-img{
+        height: 20rem;
+        object-fit: cover;
+    }
+}
+@media (min-width: 768px) and (max-width: 991px) {
+    .tab-v {
+        display: flex;
+        flex-direction: column;
+        width: 100% !important;
+        justify-content: center !important;
+        align-items: start !important;
+
+    }
+
+    .vision2 {
+        width: 100% !important;
+    }
+
+    .tab-mt {
+        margin-top: 2rem !important;
+    }
+    .pro-box{
+        height: 27rem !important;
+    }
+}
